@@ -1,6 +1,6 @@
 # MVP API
 
-- `POST /bugsie[/<api-version>]`
+- `POST /bugsie[/<version>]`
 
   Returns an id for a newly generated _bugsie_. Optionally, you can define what version of the tool you want to use to generate the _bugsie_.
 
