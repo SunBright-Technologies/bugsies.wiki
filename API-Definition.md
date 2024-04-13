@@ -1,10 +1,12 @@
 # MVP API
 
-- `POST /bugsie[/<version>]`
+- `POST /bugsie[/<version>][?seed=<seed>]`
 
-  Returns an id for a newly generated _bugsie_. Optionally, you can define what version of the tool you want to use to generate the _bugsie_.
+  Returns an id for a newly generated _bugsie_. Optionally, you can define what `version` of the tool you want to use to generate the _bugsie_.
 
-  This doesn't store anything in any database, it only generates a new random "seed" that will define a _bugsie_ deterministically.
+  If `seed` is provided, it is used to generate the bugsie id based on it, in a deterministic way.
+
+  This doesn't store anything in any database, it only generates an id that will define a _bugsie_ deterministically.
 
 - `GET /bugsie/<id>[.<format>]`
 
